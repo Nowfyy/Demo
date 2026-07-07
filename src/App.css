@@ -1,0 +1,23 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+nav{
+    background:#0077ff;
+    color:white;
+    padding:15px;
+}
+
+.card{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 8px gray;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
